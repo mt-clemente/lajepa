@@ -49,7 +49,6 @@
       <figure class="triptych-row"><div class="vwrap"><video autoplay muted loop playsinline preload="metadata" poster="assets/web/triptych/dishes_and_utensils_triptych.png" width="1200" height="400" aria-label="Dishes and utensils: camera, V-JEPA 2.1 features, Wan2.2 VAE latents"><source src="assets/web/triptych/dishes_and_utensils_triptych.mp4" type="video/mp4"></video><div class="panel-labels" aria-hidden="true"><span>Camera</span><span>V-JEPA 2.1</span><span>Video VAE</span></div></div><figcaption>Dishes and utensils</figcaption></figure>
     </div>
     <p class="caption">La-JEPA running on a Franka Panda (videos at 1.5× speed). Next to each camera view: the <strong>V-JEPA 2.1 features</strong> La-JEPA works in, and the <strong>video-VAE latents</strong> that video-generator policies work in, each projected to colours. In V-JEPA's space the robot, the objects, the table and the wall each get their own colour; the VAE mostly re-encodes appearance.</p>
-    <details class="fineprint"><summary>How these videos were made</summary><p>One PCA per representation, shared across all four videos, so a colour means the same thing in every clip. Both feature panels get the same display treatment: features are smoothed over time along the optical flow of the camera video, then lightly upscaled with an edge-aware filter guided by the camera image. VAE: Wan2.2, the video model behind Fast-WAM and Faster-WAM.</p></details>
     <button class="text-button" id="motion-toggle" type="button" aria-pressed="false">Pause videos</button>
   </section>
 
